@@ -261,6 +261,9 @@ struct kvm_vcpu_arch {
 	/* Firmware feature SBI extension context */
 	struct kvm_sbi_fwft fwft_context;
 
+	/* Indicates modified guest CSRs */
+	bool csr_dirty;
+
 	/* SBI steal-time accounting */
 	struct {
 		gpa_t shmem;
